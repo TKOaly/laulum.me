@@ -14,7 +14,7 @@ Juoman harmaan valitsen,
 jää hyllyyn I.P.A.!
 
 Lonkeron - juomakseni saan!
-Vaik' olut ois halvempaa!
+Vaikk' olut ois halvempaa!
 Lonkero - oot mun valintain
 joka jurri-iltanain.
 Lonkeron - (juomakseni saan) - kun kurkkuun saan,
