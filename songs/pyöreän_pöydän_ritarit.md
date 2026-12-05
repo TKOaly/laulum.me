@@ -32,7 +32,7 @@ Neljä suurinta - ei ei,
 neljä suurinta - juu juu,
 neljä suurinta juoppoa.
 
-:,: Hautakirjoitus: "Tässä lepäää
+:,: Hautakirjoitus: "Tässä lepää
 juomareittemme kuningas." :,:
 Juomareittemme - ei ei,
 juomareittemme - juu juu,
