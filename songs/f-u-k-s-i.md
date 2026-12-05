@@ -17,7 +17,7 @@ Kaljat bileisiin mä kannan.
 Olit ujo nuori fuksi,
 muistin oitis: Älä kuksi!
 Säännöt sanoo, älä koske,
-vaikka mieli tekisin.
+vaikka mieli tekiskin.
 lal-lal-laa-la-la-lal-lal. [x4]
 
 F-U-K-S-I, fuksi fuksisein,
@@ -29,7 +29,7 @@ en tiedä kuinka sanoisin sen paremmin.
 
 F-U-K-S-I, fuksi fuksisein,
 mä vaikka sanoin sulle ei,
-me voidaan Mantta lakittaa,
+me voidaan Manta lakittaa,
 ja vähän skumppaa kallistaa.
 Se onkin onni, että saa
-Ulliksella kanssas ristiin oksentaa.
+Ulliksella sun kanssas ristiin oksentaa.
