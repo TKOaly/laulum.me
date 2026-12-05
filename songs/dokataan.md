@@ -6,7 +6,7 @@ melody: Heilutaan
 Sitsit loppui ja meillä on pulloja vaan,
 jossei viinaa oo jäljellä pisaraakaan.
 Laskuhumalan oireita odotetaan,
-juomat lopussa on, ei yhtään dokattavaa.
+juomat lopussa, ei yhtään dokattavaa.
 
 Pidä kiinni hei mua, niin mä pitää voin sua.
 Kyllä kavereilta pitää aina saada tukea.
@@ -19,7 +19,7 @@ mutta jengi on baarissa tai sammunut vaan.
 Pidä kiinni hei mua, niin mä pitää voin sua.
 Kyllä kavereilta pitää aina saada tukea.
 
-Hei me dokatan taas,
+Hei me dokataan taas,
 mutta ei me sammuta.
 Darra uhkaa ehkä vähän,
 mutta viel ei kaduta.

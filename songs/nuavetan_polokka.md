@@ -22,7 +22,7 @@ sillon ko taitaa mallocin taikaa.
 
 Uusirivi pilkut vilkut välkyt fuksit oppii hilijallee.
 
-Tuutori parka se Gurulan puolel
+Tuutoriparka se Gurulan puolel
 kyberiä kuunnella kurjuutti,
 ku nää jäärät Navetan tuoleil
 fuksin koodia tuijjootti.
