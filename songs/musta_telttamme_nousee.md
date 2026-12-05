@@ -13,7 +13,7 @@ Lohduta minua, minä lohdutan sinua.
 Katso tuonne, näätkö sen, puistot näyttää toisiltaan.
 Alla keltaisten lahkeiden, hiki virtaa solkenaan.
 Ole minulle tuutori, kun taksit mokaa taksojaan .
-Avita minua, minä avita sinua.
+Avita minua, minä avitan sinua.
 
 Ja sinä kipuilet ja kiroilet,
 kannat aamukuuteen.
