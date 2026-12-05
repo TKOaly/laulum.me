@@ -29,6 +29,6 @@ med långa ludna svarta ben.
 tag en sup och allt går väl. :,:
 
 Vita möss som går i taket,
-råma hest och falla ner.
+råna hest och falla ner.
 :,: Men ni ska inte vara rädda,
 tag en sup och allt gör väl. :,:

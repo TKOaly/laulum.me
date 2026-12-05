@@ -3,7 +3,7 @@ title: Lasi täyttyy oluesta
 melody: Syksyn sävel
 ---
 
-Lasi täyttyy oluesta, elämä on dokaamista
+Lasi täytyy oluesta, elämä on dokaamista
 ota lasi käteen, juodaan kaljaa.
 Pyydä minut aamuteelle,
 oksennetaan parvekkeelle.

@@ -31,7 +31,7 @@ kapulaa ei olekaan.
 Tislaa, tislaa, tislaa vaan
 huomenna on sulla pontikkaa.
 Mutt' jos tislaat, tislaat, tislaat vaan,
-jäljelle jää etikkaa.
+pontikkasi sokeuttaa.
 
 Nyplää, nyplää, nyplää vaan,
 huomenna on sulla ongelma.

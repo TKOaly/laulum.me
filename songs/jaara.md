@@ -7,7 +7,7 @@ writers: Janne Löfhjelm
 "Tavoiteajassa kandi!"
 Sanoin fuksi kun mä olin viaton.
 Vois makaa alasti ja nukkuu,
-mut on kiire, tenttiin ehdittävä on.
+mut on kiire, tenttii ehdittävä on.
 Ei arvosana liene viisi,
 mut jos läpi niin mä joskus valmistun.
 Joten nousen vähin äänin,
@@ -35,10 +35,10 @@ ja tutkintosi loppuun suorittaa.
 Gurulan seinällä on taulu,
 vanha meemikuva mustavalkoinen.
 Sohvalla homeisella nainen
-Pitää läppäristään kiinni rukoillen.
+Pitää läppöristään kiinni rukoillen.
 On kirjoittanut kandin parhaan,
 koodia pienen fuksin katselee
-Fuksi löytänyt on koodistaan virheen,
+Fuksi löytänyt on koodistaan bugin,
 sitä vakavana korjailee.
 
 Puhelimen ääni
@@ -46,7 +46,7 @@ mut vetää arkeen takaisin.
 HOAS tahtoo tietää
 mihin viime vuoden nopat unohdin.
 Ja minä vastaan vaikka tiedän
-joutuvani pyörremyrskyn keskukseen.
+joutuvani pyörremyrkyn keskukseen.
 Sillä tiedän tasan tarkkaan
 mitkä sanat HOAS valitsee.
 

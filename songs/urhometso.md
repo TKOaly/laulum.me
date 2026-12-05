@@ -8,7 +8,7 @@ seisoo vielä Klurre paikallaan.
 Kampin ostoskeskuksen ohi kuljen tiedän sen,
 kohta tullut oon Klusterille.
 Hei ryyppyfrendi tuo mulle kolpakko,
-yhtä kylmä niin kuin aina ennenkin.
+yhtä kylmä niinkuin aina ennenkin.
 Mul on kova jano taas ja laiha lompakko,
 en turhaan tullut oo Klusterille.
 

@@ -13,7 +13,7 @@ ja Navettaan koodaamaan meen.
 
 Tää yö nyt ollaan vaan ja koodaillaan,
 ei mennä nukkumaan.
-Aamusella luento me feidataan
+Aamulla luennolla feidataan
 ja tentit feilataan.
 
 Se viimeinen ware mun quotan vei.

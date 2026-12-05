@@ -19,7 +19,7 @@ ja samaa unta nään:
 kuin hullu huudan tutkintoni perään.
 Pää konseptiin kun painuu,
 reputan myös tentin tän.
-Se kun ohi on,
+Se pian ohi on,
 taas liian myöhään herään.
 
 Viidestoista vuosi saapuu peruskursseineen
@@ -31,6 +31,6 @@ Taas nukun tenttisalissa
 ja samaa unta nään:
 kuin hullu huudan tutkintoni perään.
 Pää konseptiin kun painuu,
-reputan myös tentin tän.
-Se kun ohi on,
+reputan myös tentin tään.
+Se pian ohi on,
 taas liian myöhään herään.
