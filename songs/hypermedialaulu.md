@@ -4,7 +4,7 @@ melody: Jaakko kulta
 ---
 
 Javaskripti, javaskripti, C++, C++,
-Cobra sekä Perli, Cobra sekä Perli,
+Corba sekä Perli, Corba sekä Perli,
 SQL, SQL.
 
 HTML, HTML, XML, XML,

@@ -11,7 +11,7 @@ Sillä niin me saadaan huomiselle krapula
 
 Hävitetään jallut, kossut, auki ovat piikit
 Hallituksen parku kuuluu, 'Ehkä nyt jo riitti?'
-Halleluijahhei, HY:n päihdepolitiikka
+Hallelujahhei, HYn päihdepolitiikka
 Shotit, viinilasit sekä litra kirkasta
 
 Gaudiumin yllä liehuu taantumuksen viiri
@@ -40,7 +40,7 @@ Hurahuhhahhei, Physicumin leipägrilli
 Se on päivän lounas, päivällinen, yöruoka
 
 Meidän integraalipolku peittyy rakennusten alle
-Ja lukiolaisskidit rynnii käytävill' varpaille
+Ja lukiolaisskidit rynnii käytävil' varpaille
 Hurahuhhahhei, Kumpulasta tehdään suuri
 Liekö tilaa kohta lipastolle laisinkaan
 

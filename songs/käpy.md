@@ -6,7 +6,7 @@ writers: Ada
 
 Oon jo n-vuotias,
 oppimaan innokas,
-sain aineen hauskimman käpy.
+aain aineen hauskimman käpy.
 
 On paljon tehtävää,
 turhaa ja tärkeää,

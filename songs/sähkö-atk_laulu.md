@@ -3,7 +3,7 @@ title: Sähkö-ATK laulu
 melody: Jaakko Kulta
 ---
 
-Javaskripti, Javaskripti, RoR, RoR,
+Javascripti, javascripti, RoR, RoR,
 React sekä Angular, React sekä Angular,
 NoSQL, NoSQL.
 

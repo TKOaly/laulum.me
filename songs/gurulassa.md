@@ -45,7 +45,7 @@ tenteistä puhumattakaan.
 Töitä gonilla kyllä riittäis,
 mut ne ei tahtois jaksaa niitäkään.
 Ne miettii: "Tervetuloa maailmaan,
-täällei pärjää kukaan kuitenkaan."
+täällä pärjää ei kukaan kuitenkaan."
 Ada valvoo irkkiin itkien,
 "Topi auta, osaa en."
 

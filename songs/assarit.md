@@ -30,7 +30,7 @@ ei mee enää niin,
 ei mikään mee enää niin
 
 Aina etänä ei ikinä lähellä.
-Proffia ei meille riitäkään.
+Proffia ei meille riitäkkään.
 Mene vaan,
 mä voin kääntää pään.
 
