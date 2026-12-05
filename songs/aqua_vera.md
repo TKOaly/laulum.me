@@ -25,7 +25,7 @@ Kannat vettä saavilla,
 sängyn viereen varhain.
 
 Aamuyöllä vessassa
-tuumit sormi kurkussa
+tuumit sormet kurkussa
 AH, kun sentään hyvältä
 paljas vesi maistuu.
 
