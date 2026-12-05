@@ -10,7 +10,7 @@ Varres Leppäsuonkadun talo onnen tähtien,
 on hyvä olo täällä mulla, täältä lähde en.
 
 Jos kalja haisee käytävään, niin missä vika on?
-Ai onko siivousryhmä jälleen ollut vastuuton? (sarkastinen sävy?)
+Ai onko siivousryhmä jälleen ollut vastuuton?
 Ei. Kalja haisee aina, on tää sentään Klusteri,
 ja kyl se täällä haista saa, onhan tää mun kotini
 
@@ -24,8 +24,6 @@ Kai torkahdin ja kiinni jäin, ei puheet auttaneet.
 Oi jospa voisin jäädä pöydän alle nukkumaan,
 kun en kotiin mennä jaksa, aamul tänne saavun
 taas.
-
-(EI SAA!)
 
 Siis ryyppäämään, ryyppäämään Klurrelle me sännätään
 Tenttiviikko on ohi siks lisää kännätään.
@@ -43,6 +41,6 @@ Klurrel oomme juovuksissa aina sekä maanantaina,
 tiistaina, keskiviikkona ja torstaina
 
 Siis ryyppäämään, ryyppäämään Klurrelle me sännätään
-Tenttiviikko on ohi siks lisää kännätään.
+Tääkin viikko on ohi, siks taas me kännätään.
 Klurrel oomme juovuksissa aina sekä maanantaina,
 tiistaina, keskiviikkona ja torstaina
