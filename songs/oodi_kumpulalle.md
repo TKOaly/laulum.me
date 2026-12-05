@@ -1,6 +1,7 @@
 ---
 title: Oodi Kumpulalle
 melody: Pikku-Matin auto
+writers: Kumpulan järjestöt
 ---
 
 Kemisti se hakee vielä kerran lääkikseen,
@@ -29,6 +30,8 @@ Meridiaani valmistaa Heureka-oppaita...
 Speksiläiset ovat tietämättään kultissa...
 
 Mestalaiset eivät koskaan ole mestoilla...
+
+Liitu-kerho ei vielä ole järjestö...
 
 Kimmon ystävät on aina hyvinvoivia...
 
