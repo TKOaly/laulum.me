@@ -7,7 +7,7 @@ melody: Joulu on taas
 helvetin paljon viinaa. :,:
 
 :,: Huomenna on, huomenna on
-helevetin kova krapula. :,:
+helvetin kova krapula. :,:
 
 :,: I dag ska vi ta, i dag ska vi ta
 helvete mycket brännvin. :,:
@@ -20,3 +20,9 @@ kuradima palju viina. :,:
 
 :,: Homme meil on, homme meil on
 kuradima kova pohmakas. :,:
+
+:,: Tonight we shall get, tonight we shall get
+absolutely fucking hammered. :,:
+
+:,: Tomorrow we shall have, tomorrow we shall have
+hangover beyond reason. :,:
