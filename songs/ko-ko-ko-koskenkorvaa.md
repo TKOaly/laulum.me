@@ -30,9 +30,9 @@ siellä aina kunnon rä-tä-tä-tä-tä-tä,
 aina kunnon rä-tä-tä-tä-tä-tä,
 aina kunnon rä-tä-tä-tä-tä-tä saa!
 
-Tu-tu-tu-tuli-asemapatteri,
+Ty-ty-ty-tykistökomppanja,
 siellä aina kunnon TUM saa!
-Tu-tu-tu-tuli-asemapatteri,
+Ty-ty-ty-tykistökomppanja,
 siellä aina kunnon TUM,
 aina kunnon TUM,
 aina kunnon TUM saa!
